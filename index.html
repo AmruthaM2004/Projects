@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📷 Enchanting Image Gallery 📷</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Optional: Add a Google Font for extra elegance -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="gallery-header">
+        <div class="container">
+            <h1>My Captivating Photo Gallery</h1>
+            <p>A collection of moments and masterpieces.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="image-gallery" class="gallery-grid">
+            <!-- Gallery Images will be loaded here -->
+            <div class="gallery-item" data-full-src="C:\Users\Dell\Downloads\sunrise.webp">
+                <img src="C:\Users\Dell\Downloads\sunrise.webp" alt="Image 1: Sunrise">
+            </div>
+            <div class="gallery-item" data-full-src="C:\Users\Dell\Downloads\forest.jpeg">
+                <img src="C:\Users\Dell\Downloads\forest.jpeg" alt="Image 2: Forest">
+            </div>
+            <div class="gallery-item" data-full-src="C:\Users\Dell\Downloads\city.jpg">
+                <img src="C:\Users\Dell\Downloads\city.jpg" alt="Image 3: Cityscape">
+            </div>
+            <div class="gallery-item" data-full-src="C:\Users\Dell\Downloads\mountain.jpg">
+                <img src="C:\Users\Dell\Downloads\mountain.jpg" alt="Image 4: Mountain">
+            </div>
+            <div class="gallery-item" data-full-src="C:\Users\Dell\Downloads\ocean.jpg">
+                <img src="C:\Users\Dell\Downloads\ocean.jpg" alt="Image 5: Ocean">
+            </div>
+            <div class="gallery-item" data-full-src="C:\Users\Dell\Downloads\desert.jpeg">
+                <img src="C:\Users\Dell\Downloads\desert.jpeg" alt="Image 6: Desert">
+            </div>
+            <div class="gallery-item" data-full-src="C:\Users\Dell\Downloads\flower.jpeg">
+                <img src="C:\Users\Dell\Downloads\flower.jpeg" alt="Image 7: Flower">
+            </div>
+            <div class="gallery-item" data-full-src="C:\Users\Dell\Downloads\animal.webp">
+                <img src="C:\Users\Dell\Downloads\animal.webp" alt="Image 8: Animal">
+            </div>
+        </section>
+    </main>
+
+    <!-- The Image Popup Modal -->
+    <div id="image-modal" class="modal">
+        <span class="close-button" aria-label="Close image">&times;</span>
+        <img class="modal-content" id="modal-image" src="" alt="Full size image">
+        <div id="modal-caption" class="modal-caption"></div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> Your Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
